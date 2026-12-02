@@ -182,12 +182,12 @@ class _ReceiptsScreenState extends ConsumerState<ReceiptsScreen> {
                                 Container(
                                   padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                                   decoration: BoxDecoration(
-                                    color: Colors.slate.shade100,
+                                    color: const Color(0xFFF1F5F9),
                                     borderRadius: BorderRadius.circular(4),
                                   ),
                                   child: Text(
                                     r['category'],
-                                    style: TextStyle(fontSize: 10, color: Colors.slate.shade700),
+                                    style: const TextStyle(fontSize: 10, color: Color(0xFF334155)),
                                   ),
                                 ),
                               ],

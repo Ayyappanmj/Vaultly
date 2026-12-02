@@ -122,8 +122,8 @@ class _SyncStatusScreenState extends ConsumerState<SyncStatusScreen> {
         fg = Colors.red.shade800;
         break;
       default:
-        bg = Colors.slate.shade100;
-        fg = Colors.slate.shade700;
+        bg = const Color(0xFFF1F5F9);
+        fg = const Color(0xFF334155);
     }
 
     return Container(
@@ -220,15 +220,15 @@ class _SyncStatusScreenState extends ConsumerState<SyncStatusScreen> {
                               Container(
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                                 decoration: BoxDecoration(
-                                  color: Colors.slate.shade100,
+                                  color: const Color(0xFFF1F5F9),
                                   borderRadius: BorderRadius.circular(4),
                                 ),
                                 child: Text(
                                   '${item['action']} ${item['entity_type']}',
-                                  style: TextStyle(
+                                  style: const TextStyle(
                                     fontSize: 10,
                                     fontWeight: FontWeight.bold,
-                                    color: Colors.slate.shade700,
+                                    color: Color(0xFF334155),
                                   ),
                                 ),
                               ),

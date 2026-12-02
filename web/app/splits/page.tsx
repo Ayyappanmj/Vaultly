@@ -48,10 +48,11 @@ export default function SplitsPage() {
     setLoading(true);
     setError(null);
     try {
-      const data = await api.getHouseholds();
-      setHouseholds(Array.isArray(data) ? data : (data?.items || []));
-      if (data.length > 0 && !selectedHouseholdId) {
-        setSelectedHouseholdId(data[0].id);
+      const raw: any = await api.getHouseholds();
+      const items = Array.isArray(raw) ? raw : raw?.items || [];
+      setHouseholds(items);
+      if (items.length > 0 && !selectedHouseholdId) {
+        setSelectedHouseholdId(items[0].id);
       }
     } catch (err: any) {
       setError(err.message || "Failed to load households");

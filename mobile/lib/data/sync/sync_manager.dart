@@ -161,7 +161,9 @@ class SyncManager {
       // Force push by incrementing client version and resetting status
       _queue[opIndex].status = SyncOpStatus.pending;
       _queue[opIndex].payload['force_override'] = true;
-      unawaited(processQueue());
+      if (autoSync) {
+        unawaited(processQueue());
+      }
     } else {
       // Discard local operation
       _queue.removeAt(opIndex);
@@ -173,7 +175,9 @@ class SyncManager {
       op.retryCount = 0;
       op.status = SyncOpStatus.pending;
     }
-    unawaited(processQueue());
+    if (autoSync) {
+      unawaited(processQueue());
+    }
   }
 
   void clearSynced() {

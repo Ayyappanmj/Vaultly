@@ -54,8 +54,8 @@ class WarrantiesScreen extends ConsumerWidget {
         label = 'Expired';
         break;
       default:
-        bg = Colors.slate.shade100;
-        text = Colors.slate.shade700;
+        bg = const Color(0xFFF1F5F9);
+        text = const Color(0xFF334155);
         label = status;
     }
 
@@ -136,7 +136,7 @@ class WarrantiesScreen extends ConsumerWidget {
                   const SizedBox(height: 8),
                   Text(
                     w['notes'],
-                    style: TextStyle(fontSize: 11, color: Colors.slate.shade500, fontStyle: FontStyle.italic),
+                    style: const TextStyle(fontSize: 11, color: Color(0xFF64748B), fontStyle: FontStyle.italic),
                   ),
                 ],
               ],
