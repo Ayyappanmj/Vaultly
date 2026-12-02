@@ -6,7 +6,6 @@ on:
   pull_request:
     branches: [ master, main ]
   workflow_dispatch:
-      - '.github/workflows/docker.yml'
 
 jobs:
   build-images:

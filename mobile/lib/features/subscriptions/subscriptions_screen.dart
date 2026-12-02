@@ -55,11 +55,11 @@ class SubscriptionsScreen extends ConsumerWidget {
                 end: Alignment.bottomRight,
               ),
               borderRadius: BorderRadius.circular(16),
-              boxShadow: [
+              boxShadow: const [
                 BoxShadow(
-                  color: Colors.indigo.withOpacity(0.3),
+                  color: Color.fromRGBO(63, 81, 181, 0.3),
                   blurRadius: 10,
-                  offset: const Offset(0, 4),
+                  offset: Offset(0, 4),
                 ),
               ],
             ),
